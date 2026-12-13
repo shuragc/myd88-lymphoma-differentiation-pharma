@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Curated 5-Module Gene Dictionary for MYD88 L265P+ WM vs MZL Transcriptomic Decoupling (WP2-WP4)",
+    "created": "2026-12-11"
+  },
+  "modules": {
+    "Module_A_Core_MYD88_Driver": {
+      "label": "Core MYD88/NF-kB/BTK Driver",
+      "submodules": {
+        "A1_Myddosome_TLR_BTK": [
+          "MYD88", "IRAK1", "IRAK4", "IRAK2", "TRAF6", "MAP3K7", "TAB1", "TAB2", "TAB3",
+          "TOLLIP", "TLR4", "TLR7", "TLR9", "TLR10", "UNC93B1", "BTK", "HCK", "SYK"
+        ],
+        "A2a_Canonical_NFkB": [
+          "NFKB1", "RELA", "REL", "NFKBIA", "NFKBIB", "NFKBIE", "NFKBIZ", "IKBKB", "IKBKG",
+          "CHUK", "TNFAIP3", "BCL10", "MALT1", "CARD11", "BCL3", "TRAF1", "TRAF2", "TNIP1", "TNIP2", "CYLD"
+        ],
+        "A2b_NonCanonical_NFkB": [
+          "MAP3K14", "NFKB2", "RELB", "TRAF3", "BIRC2", "BIRC3", "TNFRSF13C", "TNFRSF13B"
+        ],
+        "A3_Survival_AntiApoptosis": [
+          "BCL2", "MCL1", "BCL2L1", "BCL2A1", "CFLAR", "XIAP", "BIRC5", "PIM1", "PIM2",
+          "CCND2", "IL6", "IL10", "CCL3", "CCL4", "CXCL8"
+        ]
+      }
+    },
+    "Module_B_Homing_Adhesion": {
+      "label": "Homing, Chemotaxis & Adhesion Receptors",
+      "submodules": {
+        "B1_BM_Homing_WM_Axis": [
+          "CXCR4", "ITGA4", "ITGB1", "CD44", "CXCR3", "SDC1", "SELPLG", "PECAM1",
+          "ICAM1", "ICAM2", "ICAM3", "VCAM1", "ITGAV", "ITGB3", "CD47", "ACKR3",
+          "LGALS1", "LGALS3", "JAM2", "JAM3", "ALCAM", "MCAM", "ANXA2"
+        ],
+        "B2_MZ_Mucosal_Homing_MZL_Axis": [
+          "ITGB7", "ITGAL", "ITGB2", "S1PR1", "S1PR2", "S1PR3", "S1PR4", "S1PR5",
+          "CCR6", "CCR7", "CXCR5", "SELL", "GPR183", "CD69", "CCR9", "CCR10",
+          "ITGAE", "ITGA1", "ITGA2", "ITGA6", "ITGB5", "CX3CR1", "CCR1", "CCR2",
+          "CCR4", "CCR5", "CCR8", "CXCR1", "CXCR2", "CXCR6", "XCR1", "P2RY8", "P2RY10",
+          "F11R", "CD99"
+        ],
+        "B3_Migration_Trafficking_Effectors": [
+          "RGS1", "RGS2", "RGS13", "RGS14", "RGS16", "KLF2", "L1CAM", "ROBO1",
+          "SEMA4A", "SEMA4D", "PLXNB1", "PLXNB2", "RAC1", "RAC2", "RHOA", "CDC42",
+          "VAV1", "DOCK2", "DOCK8", "ARHGEF1", "GNAI2", "GNA13", "PXN", "TLN1",
+          "VCL", "FERMT3", "ACTN1", "CORO1A", "LCP1", "MSN", "EZR", "RDX", "PTK2", "PTK2B",
+          "CXCL12", "CXCL13", "CCL19", "CCL20", "CCL21", "MADCAM1"
+        ]
+      },
+      "strict_receptors_only": [
+        "CXCR4", "CXCR5", "CXCR3", "CXCR6", "CXCR1", "CXCR2", "ACKR3",
+        "CCR1", "CCR2", "CCR4", "CCR5", "CCR6", "CCR7", "CCR8", "CCR9", "CCR10", "CX3CR1", "XCR1",
+        "S1PR1", "S1PR2", "S1PR3", "S1PR4", "S1PR5", "GPR183", "P2RY8", "P2RY10",
+        "ITGA4", "ITGB1", "ITGB7", "ITGAL", "ITGB2", "ITGAE", "ITGAV", "ITGB3", "ITGA1", "ITGA2", "ITGA6", "ITGB5",
+        "SELL", "SELPLG", "CD44", "CD69", "SDC1", "ICAM1", "ICAM2", "ICAM3", "PECAM1", "CD99", "F11R", "ALCAM"
+      ]
+    },
+    "Module_C_Diff_Identity_UPR": {
+      "label": "B-Cell Differentiation Arrest & UPR/Secretory",
+      "submodules": {
+        "C1_MarginalZone_MBC_Identity": [
+          "MNDA", "FCRL4", "FCRL5", "FCRL3", "ITGAX", "CR2", "CD22", "CD1C", "CD27",
+          "FCER2", "MS4A1", "CD19", "CD79A", "PAX5", "EBF1", "SPIB", "SPI1", "TCF3",
+          "POU2F2", "POU2AF1", "BANK1", "BLK", "FCRLA", "TCL1A", "BACH2", "BCL6",
+          "MEF2B", "MEF2C", "FOXO1", "CD83", "CD37", "CD52", "CD72", "FCGR2B", "LTB", "LTA"
+        ],
+        "C2_PlasmaCell_UPR_Secretory": [
+          "PRDM1", "IRF4", "XBP1", "MZB1", "JCHAIN", "CD38", "CD9", "DUSP22",
+          "TNFRSF17", "SLAMF7", "IGKC", "IGLC2", "IGHM", "IGHA1", "IGHG1",
+          "HSPA5", "HSP90B1", "SSR4", "SSR3", "SSR2", "FKBP11", "FKBP2", "DERL3",
+          "SEC11C", "SEC61B", "PDIA4", "PDIA6", "PPIB", "MANF", "CREB3L2", "EDEM1",
+          "ERN1", "ATF4", "ATF6", "DDIT3", "CALR", "CANX", "HERPUD1", "SDF2L1",
+          "SPCS2", "SPCS3", "OSTC", "RPN1", "RPN2", "TXNDC5", "TXNDC11"
+        ]
+      }
+    },
+    "Module_D_Bypass_Signaling_Metabolism": {
+      "label": "Bypass Signaling (PI3K/MAPK/NOTCH) & Metabolism",
+      "submodules": {
+        "D1_BCR_PI3K_AKT_mTOR": [
+          "CD79B", "BLNK", "PLCG2", "PIK3CD", "PIK3CA", "PIK3R1", "AKT1", "AKT2",
+          "MTOR", "RPTOR", "RICTOR", "RPS6KB1", "EIF4EBP1", "PTEN", "INPP5D", "GSK3B", "PRKCB"
+        ],
+        "D2_MAPK_ERK": [
+          "KRAS", "NRAS", "BRAF", "RAF1", "MAP2K1", "MAP2K2", "MAPK1", "MAPK3",
+          "DUSP1", "DUSP2", "DUSP4", "DUSP5", "DUSP6", "FOS", "FOSB", "JUN", "JUNB",
+          "JUND", "EGR1", "EGR2", "EGR3", "IER2", "SPRY2"
+        ],
+        "D3_NOTCH_Signaling": [
+          "NOTCH2", "NOTCH1", "RBPJ", "MAML1", "MAML2", "HES1", "HES4", "HEY1",
+          "DTX1", "NRARP", "SHQ1", "LFNG", "ADAM10", "PSEN1", "FBXW7"
+        ],
+        "D4_Chromatin_CellCycle_Metab": [
+          "ARID1A", "KMT2D", "CREBBP", "EP300", "TBL1XR1", "EZH2", "MKI67", "TOP2A",
+          "PCNA", "CDK4", "CDK6", "CCND1", "CCND3", "MYC", "LDHA", "HK2", "PKM",
+          "SLC2A1", "COX5A", "NDUFB8", "ATP5F1A"
+        ]
+      }
+    },
+    "Module_E_Immune_TME_Response": {
+      "label": "Antigen Presentation, IFN & Immune Crosstalk",
+      "submodules": {
+        "E1_Antigen_Presentation_MHC": [
+          "HLA-A", "HLA-B", "HLA-C", "B2M", "TAP1", "TAP2", "HLA-DRA", "HLA-DRB1",
+          "HLA-DPA1", "HLA-DPB1", "HLA-DQA1", "HLA-DQB1", "HLA-DMA", "HLA-DMB", "CIITA", "CD74", "RFX5"
+        ],
+        "E2_Interferon_Response": [
+          "ISG15", "MX1", "MX2", "IFIT1", "IFIT2", "IFIT3", "IFI44", "IFI44L", "IFI6",
+          "IFITM1", "IFITM3", "OAS1", "OAS2", "OAS3", "STAT1", "STAT2", "IRF1", "IRF7",
+          "IRF9", "GBP1", "GBP2", "CXCL9", "CXCL10", "USP18"
+        ],
+        "E3_Immune_Costim_Evasion": [
+          "CD40", "CD70", "CD80", "CD86", "ICOSLG", "TNFSF4", "TNFSF9", "CD274",
+          "PDCD1LG2", "LGALS9", "HAVCR2", "FAS", "FASLG", "TGFB1", "CCL5", "CCL22", "CCL17"
+        ]
+      }
+    }
+  }
+}
