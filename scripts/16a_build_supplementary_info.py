@@ -403,7 +403,7 @@ Chao Guo*, Ya-yue Gao, Qian-qian Ju, Min Wang, Zi-xian Liu, Yuan Huang, Li-ling 
 Department of Hematology, China-Japan Friendship Hospital, Beijing, China
 
 **Corresponding Author:**  
-Chao Guo (Email: guochao@zryhyy.org.cn)
+Chao Guo (ORCID: 0000-0003-3729-4594; Email: guochao@cjfh.org.cn)
 
 **Companion Workbook:** Complete full-row, machine-readable datasets for all Supplementary Tables S1–S10 (22 tabs) are provided in `Supplementary_Tables_S1_to_S10.xlsx`.
 
