@@ -8,9 +8,9 @@
 Official reproducible analysis pipeline, curated 5-module gene ontology, summary statistical tables, and publication figure scripts accompanying the *HemaSphere* manuscript:
 
 > **Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathways and Drug Vulnerabilities Across *MYD88*-Driven Waldenström Macroglobulinemia, Marginal Zone Lymphoma, and MCD-DLBCL**  
-> **Authors:** Chao Guo\*, Ya-yue Gao, Qian-qian Ju, Min Wang, Zi-xian Liu, Yuan Huang, Li-ling Huang, Yu Qiu, Jing-ya Wang, Yang Li, Chun-xia Zhang, Ming Gong, Zhen-ling Li  
+> **Authors:** Chao Guo\* (ORCID: [0000-0003-3729-4594](https://orcid.org/0000-0003-3729-4594)), Ya-yue Gao, Zhen-ling Li  
 > **Affiliation:** Department of Hematology, China-Japan Friendship Hospital, Beijing, China  
-> **Correspondence:** `guochao@cjfh.org.cn` | **ORCID:** [0000-0003-3729-4594](https://orcid.org/0000-0003-3729-4594)
+> **Correspondence:** `guochao@cjfh.org.cn`
 
 ---
 

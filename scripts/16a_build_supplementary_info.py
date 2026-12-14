@@ -120,7 +120,7 @@ ws_idx["A1"] = "Supplementary Tables S1–S10 — HemaSphere Original Article"
 ws_idx["A1"].font = Font(name="Arial", size=13, bold=True, color="1B2631")
 ws_idx["A2"] = "Title: Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathways and Drug Vulnerabilities Across MYD88-Driven Waldenström Macroglobulinemia, Marginal Zone Lymphoma, and MCD-DLBCL"
 ws_idx["A2"].font = sub_font
-ws_idx["A3"] = "Authors: Chao Guo*, Ya-yue Gao, Qian-qian Ju, Min Wang, Zi-xian Liu, Yuan Huang, Li-ling Huang, Yu Qiu, Jing-ya Wang, Yang Li, Chun-xia Zhang, Ming Gong, Zhen-ling Li (Department of Hematology, China-Japan Friendship Hospital, Beijing, China)"
+ws_idx["A3"] = "Authors: Chao Guo* (ORCID: 0000-0003-3729-4594), Ya-yue Gao, Zhen-ling Li (Department of Hematology, China-Japan Friendship Hospital, Beijing, China; Email: guochao@cjfh.org.cn)"
 ws_idx["A3"].font = sub_font
 
 idx_headers = ["Sheet Name", "Rows", "Columns", "Supplementary Table Title & Description"]
@@ -397,13 +397,16 @@ Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathway
 **Target Journal:** *HemaSphere* (Official Journal of the European Hematology Association, Wiley)
 
 **Authors:**  
-Chao Guo*, Ya-yue Gao, Qian-qian Ju, Min Wang, Zi-xian Liu, Yuan Huang, Li-ling Huang, Yu Qiu, Jing-ya Wang, Yang Li, Chun-xia Zhang, Ming Gong, Zhen-ling Li
+Chao Guo*, Ya-yue Gao, Zhen-ling Li
 
 **Affiliation:**  
 Department of Hematology, China-Japan Friendship Hospital, Beijing, China
 
 **Corresponding Author:**  
 Chao Guo (ORCID: 0000-0003-3729-4594; Email: guochao@cjfh.org.cn)
+
+**Code & Data Archive:**  
+GitHub Repository: `https://github.com/shuragc/myd88-lymphoma-differentiation-pharma` (v1.0.0) | Zenodo Archive: `https://doi.org/10.5281/zenodo.25154584`
 
 **Companion Workbook:** Complete full-row, machine-readable datasets for all Supplementary Tables S1–S10 (22 tabs) are provided in `Supplementary_Tables_S1_to_S10.xlsx`.
 
