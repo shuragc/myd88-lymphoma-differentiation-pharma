@@ -397,7 +397,7 @@ Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathway
 **Target Journal:** *HemaSphere* (Official Journal of the European Hematology Association, Wiley)
 
 **Authors:**  
-Chao Guo*, Ya-yue Gao, Zhen-ling Li
+Chao Guo* (guochao@cjfh.org.cn; ORCID: 0000-0003-3729-4594), Ya-yue Gao (gaoyayue19@163.com), Zhen-ling Li (lizhenling03@163.com)
 
 **Affiliation:**  
 Department of Hematology, China-Japan Friendship Hospital, Beijing, China
