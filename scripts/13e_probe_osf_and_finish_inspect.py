@@ -4,6 +4,7 @@ Step 13e:
 2. Inspect BloodCancerMultiOmics2017 lpdAll / drpar / mutCOM / drugs (all 91 drugs & primary LPL/MZL/CLL/MCL!)
 3. Inspect Sanger CMP MYD88 / CD79B / PRDM1 mutant lymphoid cell lines & GDSC1/GDSC2 drug coverage
 """
+from pathlib import Path
 import os
 import warnings
 import requests
@@ -13,7 +14,7 @@ import rdata
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DIR  = os.path.join(PROJ, "data", "wp7_pharma")
 s = requests.Session()
 

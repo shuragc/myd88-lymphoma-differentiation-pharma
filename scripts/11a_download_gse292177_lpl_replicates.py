@@ -4,13 +4,14 @@ from GSE292177 so the genetically matched mouse single-cell arm has n=4 independ
   - GSM8851650 (B2M88m_LPL_1696_BM, ~79.3 MB)
   - GSM8851653 (B2M88m_LPL_2173_BM, ~76.0 MB)
 """
+from pathlib import Path
 import os
 import re
 import subprocess
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 M_DIR = os.path.join(PROJ, "data", "raw", "scrna", "GSE292177_Myd88_Mouse")
 os.makedirs(M_DIR, exist_ok=True)
 

@@ -2,13 +2,14 @@
 Differentiation-Homing Coupling (GSE171739 32 paired BM WM CD19+/CD138+ &
 GSE235723 12,058 single-cell clonal MYD88-L265P WM B cells + MYD88 L265P vs WT PROGENy).
 """
+from pathlib import Path
 import os
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")
 RES_SC = os.path.join(PROJ, "results", "wp4_singlecell")
 FIGS = os.path.join(PROJ, "figures")

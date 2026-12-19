@@ -12,6 +12,7 @@ Purpose:
     - WM vs MZL (different entity + different niche)
     - Within-MALT Ocular vs Gastric (same entity, different niche)
 """
+from pathlib import Path
 import os
 import json
 import warnings
@@ -30,7 +31,7 @@ import decoupler as dc
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw", "GSE171059_20210323_rawcount.xlsx")
 META = os.path.join(PROJ, "data", "metadata")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")

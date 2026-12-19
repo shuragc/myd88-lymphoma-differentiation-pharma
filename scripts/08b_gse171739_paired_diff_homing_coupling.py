@@ -11,6 +11,7 @@ Why this matters:
   differentiation axis drives Homing Receptor (Module B) remodeling and correlates with WM-vs-MZL
   homing divergence provides direct human causal evidence for Master Regulator Coupling (Scenario C).
 """
+from pathlib import Path
 import os
 import re
 import json
@@ -24,7 +25,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 PROC = os.path.join(PROJ, "data", "processed")
 META = os.path.join(PROJ, "data", "metadata")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")

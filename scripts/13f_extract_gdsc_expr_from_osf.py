@@ -3,13 +3,14 @@ Step 13f: Use HTTP Range requests (remotezip-style, pure stdlib + requests) to i
 central directory of OSF DataFiles.zip (686.9 MB) and extract ONLY GDSC2_Expr & GDSC1_Expr
 (typically ~30-60 MB each) without downloading the entire 687 MB archive!
 """
+from pathlib import Path
 import io
 import os
 import struct
 import zipfile
 import requests
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 OUT  = os.path.join(PROJ, "data", "wp7_pharma")
 URL  = "https://osf.io/download/temyk/"
 

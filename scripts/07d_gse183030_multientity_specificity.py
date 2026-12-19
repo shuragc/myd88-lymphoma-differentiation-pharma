@@ -4,6 +4,7 @@ Places LPL/WM (n=22) and MZL (n=86) within the full 6-entity indolent B-cell lym
 (FL n=78, cMCL n=36, nnMCL n=7, CLL/SLL n=21) + 3 Normal controls (PB/BM, LN, Extranodal),
 comparing inter-entity transcriptomic distances BEFORE vs AFTER Homing Module ablation.
 """
+from pathlib import Path
 import os
 import warnings
 import numpy as np
@@ -16,7 +17,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 PROC = os.path.join(PROJ, "data", "processed")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")
 FIGS = os.path.join(PROJ, "figures")

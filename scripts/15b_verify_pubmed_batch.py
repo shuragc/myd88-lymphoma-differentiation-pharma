@@ -1,12 +1,13 @@
 """
 Step 15b: Fast PubMed E-utilities batch verification (unquoted keyword queries + single esummary call).
 """
+from pathlib import Path
 import json
 import os
 import time
 import requests
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 OUT  = os.path.join(PROJ, "manuscript_hemasphere")
 ref_path = os.path.join(OUT, "verified_pubmed_references.json")
 with open(ref_path, "r", encoding="utf-8") as f:

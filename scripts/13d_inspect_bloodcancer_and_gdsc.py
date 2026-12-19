@@ -2,13 +2,14 @@
 Step 13d: Inspect downloaded BloodCancerMultiOmics2017 (Dietrich JCI 2018 primary human ex vivo drug screen)
 and Sanger GDSC1/GDSC2 + CMP driver mutations for lymphoid/B-cell malignancies & MYD88 L265P lines.
 """
+from pathlib import Path
 import os
 import tarfile
 import pandas as pd
 import numpy as np
 import rdata
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DIR  = os.path.join(PROJ, "data", "wp7_pharma")
 
 # 1. Extract & inspect BloodCancerMultiOmics2017

@@ -14,6 +14,7 @@ WP7 Part 1 (14a): Real Experimental Hematologic Pharmacogenomics Ground Truth
      - GSE93156  (TMD8 MYD88+CD79B+ Idelalisib resistance)
      - GSE138126 & GSE93985 (HBL-1, OCI-Ly10, TMD8 Ibrutinib resistance)
 """
+from pathlib import Path
 import gzip
 import json
 import os
@@ -27,7 +28,7 @@ import rdata
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DDIR = os.path.join(PROJ, "data", "wp7_pharma")
 OUT  = os.path.join(PROJ, "results", "wp7_pharma")
 os.makedirs(OUT, exist_ok=True)

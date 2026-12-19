@@ -28,6 +28,7 @@ Key Analyses:
   5. WP5 9-Gene Homing-Independent WM-vs-MZL Classifier Projection onto MCD, BN2, EZB, ST2, A53, N1, and Ocular DLBCL!
   6. Survival (PFS/OS) association of the 5 modules inside MCD/C5 DLBCL.
 """
+from pathlib import Path
 import os
 import gzip
 import json
@@ -51,7 +52,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 DLBCL_DIR = os.path.join(RAW, "mcd_dlbcl")
 META = os.path.join(PROJ, "data", "metadata")

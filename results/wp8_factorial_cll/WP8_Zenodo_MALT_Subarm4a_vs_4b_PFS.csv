@@ -1,0 +1,3 @@
+Comparison,n_Group1,events_Group1,n_Group0,events_Group0,LogRank_stat,LogRank_p
+BIRC3_MALT1_Pos_vs_Neg,16,6,72,7,12.877412507544141,0.0003325717309586574
+Subarm4a_GeneticNFkB_vs_4b_DN,24,7,64,6,10.0742319835875,0.0015035728265586112

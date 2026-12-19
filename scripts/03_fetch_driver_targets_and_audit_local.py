@@ -1,11 +1,12 @@
 """Fetch canonical Ensembl CDS sequences for Magic-BLAST genotyping & audit local matrices."""
+from pathlib import Path
 import os
 import gzip
 import tarfile
 import requests
 import pandas as pd
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 META = os.path.join(PROJ, "data", "metadata")
 RAW = os.path.join(PROJ, "data", "raw")
 

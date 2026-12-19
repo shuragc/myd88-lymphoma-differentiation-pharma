@@ -10,6 +10,7 @@ Generate 6 Publication-Ready Main Figures (300 DPI PNG + Vector PDF) in figures_
 All values are read directly from audited results/ CSV files. Clean academic typography, colorblind-safe
 palette, zero raw code-style identifiers.
 """
+from pathlib import Path
 import os
 import warnings
 import numpy as np
@@ -41,7 +42,7 @@ mpl.rcParams.update({
     "ps.fonttype": 42,
 })
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RES = os.path.join(PROJ, "results")
 PUB = os.path.join(PROJ, "figures_pub")
 os.makedirs(PUB, exist_ok=True)
@@ -272,7 +273,7 @@ for i, (z, p) in enumerate(zip(perm_z, perm_p)):
 ax.set_yticks(yp); ax.set_yticklabels(perm_names, fontsize=8.2)
 ax.invert_yaxis(); ax.set_xlim(-17.8, 5.4)
 ax.set_xlabel("Permutation Z-Score (Homing R² Drop vs Expression-Matched Random Genes)")
-ax.set_title("Expression-Matched Permutation Null Falsifies Homing Dominance")
+ax.set_title("Expression-Matched Permutation Null Does Not Support Homing Dominance")
 ax.legend(loc="upper left", fontsize=7.6)
 add_panel_label(ax, "B", x=-0.38)
 
@@ -319,11 +320,22 @@ for mc in mcf_cols:
     vals = ct[mc].values
     ax.bar(xm, vals, bottom=bot, width=0.48, color=mcolors[mc], edgecolor="black", lw=0.6, label=f"Methylation Class {mc}")
     for i, v in enumerate(vals):
-        if v > 0:
-            ax.text(i, bot[i] + v/2, f"{v}/14\n({100*v/14:.0f}%)", ha="center", va="center", color="white", fontweight="bold", fontsize=9.5)
+        if v >= 3:
+            ax.text(
+                i, bot[i] + v/2, f"{v}/14\n({100*v/14:.0f}%)",
+                ha="center", va="center", color="#111827", fontweight="bold", fontsize=9.2,
+                bbox=dict(boxstyle="round,pad=0.22", fc="#FFFFFF", ec="none", alpha=0.90),
+            )
+        elif v > 0:
+            ax.annotate(
+                f"{v}/14 ({100*v/14:.0f}%)",
+                xy=(i + 0.24, bot[i] + v/2), xytext=(i + 0.31, bot[i] + v/2 + 0.4),
+                ha="left", va="center", color="#111827", fontweight="bold", fontsize=8.4,
+                arrowprops=dict(arrowstyle="-", color="#334155", lw=0.8),
+            )
     bot += vals
 ax.set_xticks(xm); ax.set_xticklabels(["LPL / WM\n(Incl. LN & Soft Tissue LPL)", "Nodal MZL\n(NMZL)"], fontsize=9.0, fontweight="bold")
-ax.set_ylabel("Number of Reference Cases (GSE237299, Blood 2026)")
+ax.set_ylabel("Number of Reference Cases (GSE237299, Blood Adv 2026)")
 ax.set_ylim(0, 18.6)
 ax.set_title(r"Epigenetic DNA Methylation Cell-of-Origin Lock" + "\n" + r"(Fisher's Exact $p = 4.99 \times 10^{-8}$; Cross-Anatomical Stability)")
 ax.annotate("LN LPL (HP-MX1116) &\nSoft-Tissue LPL (MA1115)\n→ Locked in MCF1", xy=(0, 14.0), xytext=(-0.22, 15.3),

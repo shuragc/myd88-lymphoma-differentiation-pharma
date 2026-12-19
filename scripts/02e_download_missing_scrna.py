@@ -4,6 +4,7 @@
      (GSM8851625 Blimp1KO, GSM8851635 Healthy BM, GSM8851644 LPL_1690, GSM8851647 LPL_1693)
 Uses curl.exe -C - and skips any file already at full remote size.
 """
+from pathlib import Path
 import os
 import re
 import sys
@@ -14,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 ONLY_235 = "--only-235" in sys.argv
 ONLY_292 = "--only-292" in sys.argv
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 SC_DIR = os.path.join(PROJ, "data", "raw", "scrna")
 
 jobs = []

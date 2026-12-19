@@ -3,6 +3,7 @@
   2. GSE227833: Human SMZL 5' scRNA-seq paired Spleen + Blood + HD Spleen + HD Blood [120 MB]
   3. GSE292177: Genetically matched Myd88 L252P (=L265P) Salivary Gland MALT vs BM LPL/WM + Blimp1-KO + Healthy SG/BM [~450 MB]
 """
+from pathlib import Path
 import os
 import re
 import subprocess
@@ -10,7 +11,7 @@ import requests
 import pandas as pd
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 SC_DIR = os.path.join(PROJ, "data", "raw", "scrna")
 df = pd.read_csv(os.path.join(PROJ, "data", "metadata", "geo_samples_parsed.tsv"), sep="\t")
 

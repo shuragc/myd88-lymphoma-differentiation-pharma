@@ -1,5 +1,6 @@
+from pathlib import Path
 import json, requests
-p = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\manuscript_hemasphere\verified_pubmed_references.json"
+p = str(Path(__file__).resolve().parent.parent.joinpath('manuscript_hemasphere', 'verified_pubmed_references.json'))
 d = json.load(open(p, encoding="utf-8"))
 
 # Search exact PMIDs for Chapuy 2018 Nat Med, Alaggio 2022 WHO5 Lymphoid, Chng 2009 pulmonary MALT, Mondello 2023 Blood WM

@@ -3,10 +3,11 @@ Step 15c: Extract & cross-audit exact headline metrics from ALL audited results/
 so that EVERY statistic in the HemaSphere manuscript text, Table 1, Table 2, and Figures 1-7
 is 100% consistent to the last decimal place.
 """
+from pathlib import Path
 import os
 import pandas as pd
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RES  = os.path.join(PROJ, "results")
 
 def show_csv(rel, head=25):

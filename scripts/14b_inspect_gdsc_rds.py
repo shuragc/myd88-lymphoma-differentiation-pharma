@@ -1,6 +1,7 @@
+from pathlib import Path
 import os, warnings, rdata, pandas as pd
 warnings.filterwarnings("ignore")
-D = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\data\wp7_pharma"
+D = str(Path(__file__).resolve().parent.parent.joinpath('data', 'wp7_pharma'))
 for fn in ["GDSC2_Res.rds", "GDSC2_Expr_RMA_Normalized_and_Log_Transformed.rds", "GDSC1_Res.rds"]:
     obj = rdata.read_rds(os.path.join(D, fn))
     print(fn, type(obj), getattr(obj, "shape", "?"))

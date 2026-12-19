@@ -7,6 +7,7 @@ and ALL 5 Real MYD88+ SMZL / ABC-DLBCL Drug-Perturbation & Acquired-Resistance G
   - GSE138126: HBL-1 & OCI-Ly10 (MYD88 L265P+ ABC-DLBCL) Ibrutinib-Resistant vs Parental (GPL13497)
   - GSE63029:  TMD8, OCI-Ly10, HBL1, OCI-Ly3 (4 MYD88 L265P+ ABC-DLBCL lines) IRAK4i ND-2158 vs ND-1659 (GPL4133)
 """
+from pathlib import Path
 import gzip
 import json
 import os
@@ -19,7 +20,7 @@ import rdata
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DDIR = os.path.join(PROJ, "data", "wp7_pharma")
 OUT  = os.path.join(PROJ, "results", "wp7_pharma")
 

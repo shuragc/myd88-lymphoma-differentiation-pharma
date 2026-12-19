@@ -1,10 +1,11 @@
 """Fetch PMC open-access XML for key cohort papers and extract MYD88/CXCR4/genotype details."""
+from pathlib import Path
 import os
 import re
 import time
 import requests
 
-OUT_DIR = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\data\metadata\pmc_texts"
+OUT_DIR = str(Path(__file__).resolve().parent.parent.joinpath('data', 'metadata', 'pmc_texts'))
 os.makedirs(OUT_DIR, exist_ok=True)
 
 pmcids = {

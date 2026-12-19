@@ -1,7 +1,7 @@
 {
-  "title": "Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathways and Drug Vulnerabilities Across MYD88-Driven WM, MZL, and MCD-DLBCL (Analysis Pipeline & Summary Data)",
+  "title": "Master Differentiation Switches—Not Homing Receptors—Govern Signaling Wiring, Drug Vulnerabilities, and Pan-Lymphoma Prognosis Across MYD88-Driven and Related B-Cell Neoplasms (Analysis Pipeline & Summary Data)",
   "upload_type": "software",
-  "description": "Reproducible multi-platform transcriptomic, epigenetic, single-cell, and four-tier hematology pharmacogenomics analysis pipeline, curated 5-module gene ontology, summary statistical tables, and publication figure scripts accompanying the HemaSphere manuscript by Guo et al. (Department of Hematology, China-Japan Friendship Hospital, Beijing, China).",
+  "description": "Reproducible 11-layer multi-platform transcriptomic, epigenetic, single-cell, 2x2 factorial, four-tier hematology pharmacogenomics, and pan-lymphoma prognostic (n=1,283) analysis pipeline, curated 5-module gene ontology, 45 summary statistical tables, and publication figure scripts accompanying the Genome Medicine manuscript by Guo et al. (Department of Hematology, China-Japan Friendship Hospital, Beijing, China).",
   "creators": [
     {
       "name": "Guo, Chao",
@@ -18,16 +18,18 @@
     }
   ],
   "access_right": "open",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "mit",
   "keywords": [
     "Waldenstrom macroglobulinemia",
     "marginal zone lymphoma",
+    "chronic lymphocytic leukemia",
     "MCD diffuse large B-cell lymphoma",
     "MYD88 L265P",
     "plasma cell differentiation",
     "pharmacogenomics",
+    "prognostic signature",
     "single-cell RNA-seq",
-    "HemaSphere"
+    "Genome Medicine"
   ]
 }

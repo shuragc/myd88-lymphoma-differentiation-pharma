@@ -1,4 +1,5 @@
 """Resumable curl-based downloader for GSE296167 (13 MYD88+ WM scRNA), GSE235723 (MYD88 L265P vs WT WM), and GSE227833 (SMZL 5' paired spleen/blood)."""
+from pathlib import Path
 import os
 import re
 import subprocess
@@ -6,7 +7,7 @@ import requests
 import pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 SC_DIR = os.path.join(PROJ, "data", "raw", "scrna")
 df = pd.read_csv(os.path.join(PROJ, "data", "metadata", "geo_samples_parsed.tsv"), sep="\t")
 

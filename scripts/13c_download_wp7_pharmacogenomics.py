@@ -10,10 +10,11 @@ Step 13c: Download verified hematologic pharmacogenomics & drug-perturbation dat
      - GSE93985  (TMD8 parental vs Ibrutinib-resistant)
      - GSE63029  (MYD88+ lymphoma IRAK4 inhibitor)
 """
+from pathlib import Path
 import os
 import requests
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 OUT  = os.path.join(PROJ, "data", "wp7_pharma")
 os.makedirs(OUT, exist_ok=True)
 

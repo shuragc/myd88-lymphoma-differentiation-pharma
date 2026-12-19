@@ -3,12 +3,13 @@ Step 15a: Query NCBI PubMed E-utilities to retrieve 100% verified bibliographic 
 (Authors, Title, Journal ISOAbbrev, Year, Volume, Issue, Pages, DOI, PMID) for all references
 to be formatted in exact AMA style for HemaSphere submission.
 """
+from pathlib import Path
 import json
 import os
 import time
 import requests
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 OUT  = os.path.join(PROJ, "manuscript_hemasphere")
 os.makedirs(OUT, exist_ok=True)
 

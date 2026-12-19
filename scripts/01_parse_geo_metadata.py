@@ -1,4 +1,5 @@
 """Parse downloaded GEO series_matrix.txt.gz files and summarize sample metadata + supplementary URLs."""
+from pathlib import Path
 import gzip
 import glob
 import os
@@ -6,7 +7,7 @@ import re
 import json
 from collections import Counter
 
-META_DIR = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\data\metadata"
+META_DIR = str(Path(__file__).resolve().parent.parent.joinpath('data', 'metadata'))
 OUT_SUMMARY = os.path.join(META_DIR, "geo_metadata_audit.txt")
 OUT_SAMPLES = os.path.join(META_DIR, "geo_samples_parsed.tsv")
 

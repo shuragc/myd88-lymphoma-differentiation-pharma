@@ -8,6 +8,7 @@ Performs:
   4. Homing Module Ablation & Residualization + 1,000x Expression-Matched Permutation Null.
   5. Difference-in-Differences (DiD) controlling for Normal BM/PB vs Normal LN/Extranodal baselines.
 """
+from pathlib import Path
 import os
 import gzip
 import tarfile
@@ -27,7 +28,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 RES_W2 = os.path.join(PROJ, "results", "wp2_drivers")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")

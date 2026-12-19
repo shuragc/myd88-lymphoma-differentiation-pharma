@@ -18,6 +18,7 @@ Key analyses:
   6. WP5: Homing-Independent Diagnostic Classifier trained on Discovery cohorts (GSE171739 + GSE25638 + GSE35348)
           and evaluated STRICTLY OUT-OF-COHORT on Held-Out External Validation cohorts (GSE9656 + GSE13314 + GSE39577 + GSE146814)!
 """
+from pathlib import Path
 import os
 import gzip
 import glob
@@ -42,7 +43,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW_MA = os.path.join(PROJ, "data", "raw", "microarray_gpl570")
 META = os.path.join(PROJ, "data", "metadata")
 PROC = os.path.join(PROJ, "data", "processed")

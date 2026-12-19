@@ -3,6 +3,7 @@ Stratify WM (GSE232994, n=14 WM + 9 IgM-MGUS + 5 HD) along the Gagler/Roos-Weil 
 and test whether MALT (MYD88-High Fusion-Neg & Overall) is transcriptionally closer to MBC-like WM than PC-like WM!
 Also evaluate clinical PFS association of the 5 modules in the Zenodo 19388891 MALT cohort (n=80+ with PFS).
 """
+from pathlib import Path
 import os
 import json
 import warnings
@@ -15,7 +16,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 META = os.path.join(PROJ, "data", "metadata")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")

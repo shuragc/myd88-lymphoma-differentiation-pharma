@@ -2,6 +2,7 @@
 Step 13g: Inspect contents of CMP_Project_Score2_fitness_scores.zip, BloodCancerMultiOmics2017 exprTreat,
 and sample annotations of all 6 GEO drug-perturbation/resistance cohorts.
 """
+from pathlib import Path
 import gzip
 import os
 import zipfile
@@ -10,7 +11,7 @@ import pandas as pd
 import rdata
 
 warnings.filterwarnings("ignore")
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DIR  = os.path.join(PROJ, "data", "wp7_pharma")
 
 print("=== 1. CMP_Project_Score2_fitness_scores.zip contents ===")

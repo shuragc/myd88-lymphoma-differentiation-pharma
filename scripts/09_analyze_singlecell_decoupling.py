@@ -7,6 +7,7 @@ WP2/WP3/WP4 Pure Single-Cell Malignant B-Cell Decoupling Pipeline:
       GSE235723 (5 confirmed MYD88 L265P WM, 2 MYD88 WT WM, 2 Healthy BM CD19+)
       vs GSE227833 (3 IgM+ Hyperexpanded SMZL paired Spleen + Peripheral Blood + HD Spleen/PBMC)!
 """
+from pathlib import Path
 import os
 import sys
 import glob
@@ -36,7 +37,7 @@ import seaborn as sns
 warnings.filterwarnings("ignore")
 sc.settings.verbosity = 1
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 SC_DIR = os.path.join(RAW, "scrna")
 META = os.path.join(PROJ, "data", "metadata")

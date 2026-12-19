@@ -17,6 +17,7 @@ Methodological Safeguards (Anti-Solid-Tumor-Artifact Design):
      (D) GSE227833 Human Paired SMZL Spleen vs Peripheral Blood clonal pseudobulk (n=3 pts)!
      (E) GSE292177 Mouse Myd88-L252P (n=4 LPL_BM mice vs MALT_SG vs Blimp1-KO_SG) causal drug shift!
 """
+from pathlib import Path
 import glob
 import gzip
 import json
@@ -39,7 +40,7 @@ import rdata
 warnings.filterwarnings("ignore")
 sc.settings.verbosity = 0
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW  = os.path.join(PROJ, "data", "raw")
 META = os.path.join(PROJ, "data", "metadata")
 PROC = os.path.join(PROJ, "data", "processed")

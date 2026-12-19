@@ -10,6 +10,7 @@ Generate Publication-Grade Figure 7 (300 DPI PNG + Vector PDF) in figures_pub/:
   E: Human Single-Cell Intra-Clone WM (5/5 pts PC-like vs MBC-like) & Paired SMZL Spleen vs Blood (3/3 pts)
   F: Direct Causal Proof in Mouse Myd88-L252P (n=4 LPL_BM vs MALT_SG & Prdm1/Blimp1-KO Reversal on 13/20 Drugs)
 """
+from pathlib import Path
 import os
 import warnings
 import numpy as np
@@ -40,7 +41,7 @@ mpl.rcParams.update({
     "ps.fonttype": 42,
 })
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RES  = os.path.join(PROJ, "results", "wp7_pharma")
 PUB  = os.path.join(PROJ, "figures_pub")
 os.makedirs(PUB, exist_ok=True)

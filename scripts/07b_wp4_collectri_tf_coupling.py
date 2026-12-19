@@ -4,6 +4,7 @@ WP4 Master Regulator & Homing-Differentiation Coupling Analysis using CollecTRI 
   2. Directly maps curated TF -> Target regulatory edges from CollecTRI onto Module B (Homing Receptors) vs Module A (Core Drivers) vs Module C (Differentiation/UPR) to test the Master Regulator Coupling Hypothesis!
   3. Stratifies GSE232994 WM patients along the MBC-like vs PC-like differentiation axis and compares distance to OAML/MALT.
 """
+from pathlib import Path
 import os
 import json
 import warnings
@@ -16,7 +17,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 META = os.path.join(PROJ, "data", "metadata")
 RES_W2 = os.path.join(PROJ, "results", "wp2_drivers")
 RES_W3 = os.path.join(PROJ, "results", "wp3_homing")

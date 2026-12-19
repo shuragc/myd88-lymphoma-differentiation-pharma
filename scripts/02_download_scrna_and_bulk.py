@@ -1,4 +1,5 @@
 """Parallel downloader for open WM and MZL single-cell and remaining bulk matrices."""
+from pathlib import Path
 import os
 import re
 import time
@@ -6,7 +7,7 @@ import requests
 import pandas as pd
 from concurrent.futures import ThreadPoolExecutor
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 SC_DIR = os.path.join(RAW, "scrna")
 os.makedirs(SC_DIR, exist_ok=True)

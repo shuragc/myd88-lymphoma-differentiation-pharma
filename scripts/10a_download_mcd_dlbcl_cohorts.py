@@ -3,13 +3,14 @@
   2. Chapuy Nat Med 2018 (GSE98588, n=137 on EXACT SAME GPL570 platform!) + PMC6126999 C1-C5 cluster table
   3. Wright Cancer Cell 2020 (PMC8459709) LymphGen 2.0 subtype assignments (MCD, BN2, N1, EZB, ST2, A53)
 """
+from pathlib import Path
 import os
 import re
 import subprocess
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 DLBCL_DIR = os.path.join(PROJ, "data", "raw", "mcd_dlbcl")
 os.makedirs(DLBCL_DIR, exist_ok=True)
 

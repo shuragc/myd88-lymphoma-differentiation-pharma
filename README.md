@@ -1,13 +1,12 @@
-# Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathways and Drug Vulnerabilities Across *MYD88*-Driven WM, MZL, and MCD-DLBCL
+# Master Differentiation Switches—Not Homing Receptors—Govern Signaling Wiring, Drug Vulnerabilities, and Pan-Lymphoma Prognosis Across *MYD88*-Driven and Related B-Cell Neoplasms
 
 <!-- gh-zenodo-doi-badge:start -->
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25154584.svg)](https://doi.org/10.5281/zenodo.25154584)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25407939.svg)](https://doi.org/10.5281/zenodo.25407939)
 <!-- gh-zenodo-doi-badge:end -->
 
+Official reproducible 11-layer multi-omics analysis pipeline, curated 5-module gene ontology, summary statistical tables, and publication figure scripts accompanying the *Genome Medicine* Research manuscript (Release `v1.1.0`):
 
-Official reproducible analysis pipeline, curated 5-module gene ontology, summary statistical tables, and publication figure scripts accompanying the *HemaSphere* manuscript:
-
-> **Master Differentiation Switches—Not Homing Receptors—Decouple Driver Pathways and Drug Vulnerabilities Across *MYD88*-Driven Waldenström Macroglobulinemia, Marginal Zone Lymphoma, and MCD-DLBCL**  
+> **Master Differentiation Switches—Not Homing Receptors—Govern Signaling Wiring, Drug Vulnerabilities, and Pan-Lymphoma Prognosis Across *MYD88*-Driven and Related B-Cell Neoplasms**  
 > **Authors:** Chao Guo\* (`guochao@cjfh.org.cn`, ORCID: [0000-0003-3729-4594](https://orcid.org/0000-0003-3729-4594)), Ya-yue Gao (`gaoyayue19@163.com`), Zhen-ling Li (`lizhenling03@163.com`)  
 > **Affiliation:** Department of Hematology, China-Japan Friendship Hospital, Beijing, China  
 > **Correspondence:** `guochao@cjfh.org.cn`
@@ -20,13 +19,20 @@ Official reproducible analysis pipeline, curated 5-module gene ontology, summary
 
 ---
 
+## What's New in Release `v1.1.0`
+- **Full 11-Layer Integration (WP1–WP8, Figures 1–10):** Adds 2×2 factorial *Entity × MYD88* decoupling (`WM × M-CLL` and `CLL × DLBCL`), *MYD88*-WT MALT Sub-arm 4a/4b stratification (*BIRC3*::*MALT1* / *TNFAIP3*), CLL same-compartment orthogonal anchoring (including PACE 450K methylomes and `GSE111014` paired human *in vivo* ibrutinib scRNA-seq), the **15-gene zero-homing 3-class diagnostic classifier (WM vs MZL/MALT vs CLL)**, and **pan-lymphoma clinical survival validation across 7 survival + 2 WM progression cohorts (*n* = 1,283)** with PBMC myeloid-dilution purity auditing.
+- **100% Portable Relative Paths:** Removed all host-specific absolute paths across every Python and R script (`Path(__file__).resolve().parent.parent`).
+- **Complete Environment Specification:** Added `rdata`, `h5py`, `igraph`, `leidenalg`, `umap-learn`, and `pillow` to `requirements.txt`.
+- **Expanded Machine-Readable Supplementary Tables:** Upgraded to 46-sheet `Additional_File_2_Supplementary_Tables_S1_to_S15.xlsx` (45 structured data tables `S1`–`S15I`).
+
+---
+
 ## Key Biological & Translational Findings
 
-1. **Conserved *MYD88* Survival Core vs Divergent Upstream Wiring:** Formal Two One-Sided Tests (TOST) establish statistical equivalence on canonical NF-κB (`A2a`, *p*_TOST = 0.048) between sorted WM CD19+ and *MYD88*-high MZL, and on Myddosome (`A1`, *p*_TOST = 0.025) and anti-apoptotic survival (`A3`, *p*_TOST = 0.022) between WM and MCD-DLBCL—whereas WM maintains p53/JAK-STAT with suppressed PI3K/MAPK, MZL activates BCR–PI3Kδ/MAPK, and MCD-DLBCL unleashes *MYC*/*E2F* proliferation with p53 collapse and somatic *PRDM1* arrest.
-2. **Falsification of Independent Homing-Receptor Dominance:** Across six multi-platform cohorts (NanoString, Affymetrix GPL570, *Myd88* L252P mice, human clonal scRNA-seq, Harmony 3′/5′-aligned scRNA-seq, and Affymetrix Triad), homing receptors explain **<1.5% unique variance** (0.14%–1.4%), fail all 7 expression-matched permutation nulls (*p* = 0.14–1.00), exhibit **zero cell-intrinsic CRISPR survival essentiality** (0/11 receptors in Project Score2), and show no PFS association.
-3. **Four-Layer Causal Proof (`PAX5`/`BACH2` vs `PRDM1`/`XBP1` → Homing & Drug Response):** Direct genetic deletion of *Prdm1*/*Blimp1* on the identical *Myd88* L252P mutation and salivary gland organ (`GSE292177`) flips homing back to the MZL pole and causally reverses **13/20 core lymphoid drugs**.
-4. **Cross-Lineage Symmetry & 9-Gene Homing-Independent Classifier:** Achieves external GPL570 **AUC = 0.957** and cross-platform RNA-seq **AUC = 0.799**, mapping **WM ↔ MCD** versus **MZL ↔ BN2** across 409 WES-genotyped DLBCLs (*p* = 2.56×10⁻⁵).
-5. **Four-Tier Hematology Pharmacogenomics (WP7):** Anchored in real primary human 64-drug ex vivo screens (`BloodCancerMultiOmics2017` PACE), Project Score2 CRISPR dependencies, four *MYD88*-mutant perturbation/resistance cohorts (including zanubrutinib and BTK PROTAC `BGB-16673` in `Karpas-1718`), and strictly Hematopoietic/Lymphoid-trained (194 cell lines) Ridge transfer. Within single *MYD88* L265P+ WM clones (5/5 patients), plasmacytic maturation reduces ibrutinib/venetoclax sensitivity while shifting vulnerability toward lenalidomide (*p* = 0.033) and mTOR inhibition.
+1. **Conserved *MYD88* Survival Trunk vs Epigenetic Cell-of-Origin Dominance:** Formal TOST equivalence establishes conserved canonical NF-κB (`A2a`) and *BCL2*/*PIM1* (`A3`) survival across WM, *MYD88*-high MZL, *MALT1*-rearranged MALT, and MCD-DLBCL. In Type-III 2×2 factorial models, entity/cell-of-origin marginal variance exceeds *MYD88* genotype by **6.2–21-fold** (and **24-fold** in PACE 450K DNA methylomes: `IGHV` 12.14% vs *MYD88* 0.51%).
+2. **Refutation of Independent Homing-Receptor Dominance & 4-Layer Causal Proof:** Across bulk, single-cell, Harmony-aligned, and same-compartment CLL cohorts, unique homing variance stays **<1.5%–3.3%**, homing ablation preserves classification (AUC 0.968–1.000), and all 11 homing receptors show zero 2D CRISPR essentiality. Deleting *Prdm1*/*Blimp1* in *Myd88* L252P mice (`GSE292177`) flips homing back to MZL and causally reverses **13/20 core lymphoid drugs**.
+3. **Four-Tier Hematology Pharmacogenomics:** Anchored in primary human 64-drug *ex vivo* screens (`BloodCancerMultiOmics2017` PACE, *n* = 249), Project Score2 CRISPR dependencies, 4 *MYD88*+ drug perturbation cohorts, *in vivo* ibrutinib CLL scRNA-seq (`GSE111014`), and 194 pure hematopoietic/lymphoid GDSC lines. Within single *MYD88* L265P+ WM clones (5/5 patients), plasmacytic maturation reduces BTK/PI3Kδ/BCL2 sensitivity while opening vulnerability to ER-stress/HSP90/proteasome, mTOR, and lenalidomide targeting.
+4. **Site-Agnostic 15-Gene Zero-Homing 3-Class Classifier & Pan-Lymphoma Prognosis (*n* = 1,283):** Achieves Macro-AUC **1.0000** (NanoString CV, *n* = 129), **0.9854** (7 held-out GPL570 studies, *n* = 598), **0.9784** (3 bulk RNA-seq cohorts, *n* = 273; 0/136 CLL miscalled as WM), and **0.8825** (17 single-cell pseudobulks). Without survival overfitting, its locked diagnostic axis independently predicts survival across CLL (PACE OS adjusted HR = 0.50, *p* = 0.0074) and DLBCL (Schmitz PFS/OS adjusted HR = 0.76/0.75, *p* ≤ 0.025), *EBF1* protects uniformly in 3-cohort DLBCL meta-analysis (HR = 0.71, *I*² = 0%, *p* = 6.9×10⁻⁹), *PKM*/*TOP2A* boost MALT PFS C-index from 0.717 to 0.844–0.875, and CD19+-purified PACE PRS resolves PBMC myeloid-dilution confounding (`GSE22762` OS adjusted HR = 1.76, *p* = 0.0091).
 
 ---
 
@@ -37,52 +43,28 @@ Official reproducible analysis pipeline, curated 5-module gene ontology, summary
 │   └── five_module_genes.json          # Curated 5-module, 16-submodule & 50 strict homing receptor ontology
 ├── scripts/
 │   ├── 00_sra_myd88_cxcr4_genotyper_pipeline.py   # Zero-disk streaming SRA MYD88/CXCR4 genotyper
-│   ├── 01_parse_geo_metadata.py ... 04_*          # Public metadata parsing & data acquisition
-│   ├── 05_analyze_gse183030_nanostring.py         # Layer 1: Zero-batch NanoString DiD & homing ablation
-│   ├── 06_analyze_bulk_wm_vs_malt.py              # Layer 2: Multi-organ bulk RNA-seq DiD & PROGENy
-│   ├── 07_*                                       # Epigenetic methylation (GSE237299), CollecTRI TF & same-organ control
-│   ├── 08_*                                       # Layer 3: GPL570 meta-cohort, TOST, 32 paired WM & 9-gene LASSO
-│   ├── 09_*                                       # Layers 5–6: Human & mouse pure clonal scRNA-seq decoupling
-│   ├── 10a_* / 10b_analyze_mcd_dlbcl_triad.py     # Layer 7: MCD-DLBCL triad, PRDM1-MUT natural KO & survival
-│   ├── 11a_* / 11b_reviewer_sensitivity_analyses.py # n=4 LPL mouse replicates, pseudobulk, Harmony 3'/5', Blom Rank-Z
+│   ├── 01_parse_geo_metadata.py ... 11b_*         # Layers 1–7: Bulk, Methylation, scRNA-seq, MCD-DLBCL & Sensitivity Checks
 │   ├── 12_generate_publication_figures.py         # Publication Figures 1–6
-│   ├── 13* / 14*                                  # Layer 8 (WP7): PACE ex vivo, CRISPR, GEO drug cohorts, Lymphoid Ridge & Figure 7
-│   ├── 15*                                        # PubMed AMA reference audit & manuscript builder
-│   └── 16a_* / 16b_generate_graphical_abstract.py # Supplementary Information & Graphical Abstract generator
+│   ├── 13* / 14*                                  # Layer 8 (WP7): 4-tier hematology pharmacogenomics & Figure 7
+│   ├── 15a_extract_pace_rnaseq_and_meth.R         # Layer 9: PACE RNA-seq & 450K methylome extraction
+│   ├── 15b* ... 15g_generate_publication_figures_wp8.py  # Layer 10 (WP8): 2x2 factorial, MALT 4a/4b, CLL anchor, 15G 3-class & Figs 8–9
+│   ├── 16a* / 16b_generate_figure10_prognostics.py       # Layer 11 (WP8): 7+2 cohort pan-lymphoma prognosis (n=1,283) & Figure 10
+│   └── 18_build_genome_medicine_package.py        # Reproducible manuscript, Additional Files & zero-defect QC builder
 ├── results/
-│   ├── Table1_Master_Cohort_CONSORT.csv           # Master cohort & genotype provenance table
-│   ├── sensitivity_checks/                        # Patient-level pseudobulk, Harmony 3'/5', Blom Rank-Z invariance
-│   ├── wp2_drivers/                               # Submodule TOST, PROGENy, CollecTRI results
-│   ├── wp3_homing/                                # Ablation, residualization, 3-way VarPart, LASSO & PFS
-│   ├── wp4_methylation/                           # GSE237299 EPIC methylation classification
-│   ├── wp4_singlecell/                            # Pure human clonal & mouse n=4/Blimp1-KO single-cell statistics
-│   ├── wp6_mcd_dlbcl/                             # MCD triad TOST, PRDM1-MUT KO, dual-axis projection
-│   └── wp7_pharma/                                # 4-tier hematology pharmacogenomics statistics
+│   ├── Table1_Master_Cohort_CONSORT.csv
+│   ├── sensitivity_checks/, wp2_drivers/, wp3_homing/, wp4_methylation/, wp4_singlecell/, wp6_mcd_dlbcl/, wp7_pharma/
+│   ├── wp8_factorial_cll/                         # 2x2 factorial, MALT 4a/4b, CLL anchor, 15G 3-class & in vivo ibrutinib
+│   └── wp8_prognosis/                             # 7+2 cohort survival, meta-Cox, bidirectional PRS & PBMC purity audit
 ├── supplementary/
-│   └── Supplementary_Tables_S1_to_S10.xlsx        # Complete 22-sheet machine-readable Supplementary Tables S1–S10
+│   └── Additional_File_2_Supplementary_Tables_S1_to_S15.xlsx  # 46-sheet workbook (Tables S1–S15I)
 ├── figures/
 │   ├── Graphical_Abstract.png
-│   └── Figure_1.png ... Figure_7.png              # 300 DPI publication main figures
+│   └── Figure_1.png ... Figure_10.png             # 300 DPI publication main figures
 ├── requirements.txt
 ├── CITATION.cff
 ├── .zenodo.json
 └── LICENSE
 ```
-
----
-
-## Public Datasets Analyzed (All Open-Access Accessions)
-
-| Layer | Accessions / Sources | Platform |
-| :--- | :--- | :--- |
-| **1** | `GSE183030` | NanoString nCounter (*n* = 356) |
-| **2** | `GSE232994`, Zenodo `19388891`, `GSE276421`, `GSE171059` | Full-Transcriptome Bulk RNA-seq (*n* = 221) |
-| **3** | `GSE171739`, `GSE9656`, `GSE25638`, `GSE35348`, `GSE13314`, `GSE39577`, `GSE146814` | Affymetrix HG-U133 Plus 2.0 (*n* = 355) |
-| **4** | `GSE237299` | Illumina EPIC DNA Methylation (*n* = 28) |
-| **5** | `GSE292177` | Mouse *Myd88* L252P & *Blimp1*-KO 10x scRNA-seq (13,979 pure B cells) |
-| **6** | `GSE235723` (*HemaSphere* 2024), `GSE227833` | Human WM & paired SMZL clonal scRNA-seq (28,644 pure B cells) |
-| **7** | Schmitz (*NEJM* 2018; NCI GDC/Getz Lab), Chapuy `GSE98588` | WES-genotyped DLBCL RNA-seq (*n* = 409) & Affymetrix (*n* = 125) |
-| **8** | Bioconductor `BloodCancerMultiOmics2017` (PACE), Sanger GDSC1/2 + Project Score2, `GSE312595`, `GSE63029`, `GSE173984`, `GSE93156` | Primary 64-drug ex vivo screen (*n* = 249), CRISPR (32 lymphoid lines), 194 GDSC heme lines, 4 *MYD88*+ drug cohorts |
 
 ---
 
@@ -93,17 +75,15 @@ python -m venv .venv
 # Activate environment, then install dependencies:
 pip install -r requirements.txt
 
-# 1. Regenerate all main figures directly from included summary results/tables:
+# Regenerate all 10 publication figures directly from included summary results:
 python scripts/12_generate_publication_figures.py
 python scripts/14e_generate_figure7_pharmacogenomics.py
-python scripts/16b_generate_graphical_abstract.py
-
-# 2. Full end-to-end pipeline from public GEO/GDSC/PACE downloads:
-# Run scripts sequentially from 01_parse_geo_metadata.py through 14d_fix_mouse_4rep_drugshift.py.
+python scripts/15g_generate_publication_figures_wp8.py
+python scripts/16b_generate_figure10_prognostics.py
 ```
 
 ---
 
 ## License & Citation
 
-Released under the [MIT License](LICENSE). Please cite the accompanying *HemaSphere* manuscript and Zenodo software archive (see `CITATION.cff`).
+Released under the [MIT License](LICENSE). Please cite the accompanying *Genome Medicine* manuscript and Zenodo software archive (see `CITATION.cff`).

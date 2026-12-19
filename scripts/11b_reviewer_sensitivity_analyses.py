@@ -12,6 +12,7 @@ Reviewer-Proof Methodological Sensitivity & Robustness Suite (WP1-WP6):
           (invariant to ANY monotonic cross-CDF/cross-platform distortion!) across C5/MCD vs WM_CD19+ vs MZL_Hi!
   4. Sensitivity D: Generates publication-ready Table 1 (Master Cohort & CONSORT Inventory CSV).
 """
+from pathlib import Path
 import os
 import glob
 import gzip
@@ -36,7 +37,7 @@ import scanpy as sc
 warnings.filterwarnings("ignore")
 sc.settings.verbosity = 0
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 SC_DIR = os.path.join(RAW, "scrna")
 DLBCL_DIR = os.path.join(RAW, "mcd_dlbcl")

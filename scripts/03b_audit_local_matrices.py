@@ -1,10 +1,11 @@
 """Audit local Bulk, NanoString, and DNA Methylation metadata & dimensions."""
+from pathlib import Path
 import os
 import gzip
 import tarfile
 import pandas as pd
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 
 # 1. GSE237299 methylation sample breakdown

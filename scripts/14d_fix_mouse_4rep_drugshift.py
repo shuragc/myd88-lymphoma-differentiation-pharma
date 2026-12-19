@@ -3,6 +3,7 @@ Step 14d: Re-run ONLY section 6C (Mouse GSE292177 Myd88-L252P) using the exact B
 from 09_analyze_singlecell_decoupling.py so ALL n=4 independent LPL_BM mice (1690, 1693, 1696, 2173)
 enter WP7_2F_Mouse_Myd88L252P_Causal_DrugShift_Summary.csv with full 4-mouse statistics!
 """
+from pathlib import Path
 import json
 import os
 import warnings
@@ -19,7 +20,7 @@ import rdata
 warnings.filterwarnings("ignore")
 sc.settings.verbosity = 0
 
-PROJ   = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ   = str(Path(__file__).resolve().parent.parent)
 META   = os.path.join(PROJ, "data", "metadata")
 SC_DIR = os.path.join(PROJ, "data", "raw", "scrna", "GSE292177_Myd88_Mouse")
 DDIR   = os.path.join(PROJ, "data", "wp7_pharma")

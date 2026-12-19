@@ -1,12 +1,13 @@
 """Download compact same-platform GPL570 microarray series matrices for WM, SMZL, MALT, and Normal B/PC controls."""
+from pathlib import Path
 import os
 import re
 import subprocess
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-META = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\data\metadata"
-RAW_MA = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88\data\raw\microarray_gpl570"
+META = str(Path(__file__).resolve().parent.parent.joinpath('data', 'metadata'))
+RAW_MA = str(Path(__file__).resolve().parent.parent.joinpath('data', 'raw', 'microarray_gpl570'))
 os.makedirs(RAW_MA, exist_ok=True)
 
 gses = ["GSE171739", "GSE9656", "GSE25638", "GSE13314", "GSE39577", "GSE146814", "GSE35348"]

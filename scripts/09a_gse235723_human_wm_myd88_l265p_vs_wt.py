@@ -12,6 +12,7 @@ Two Definitive Single-Cell Tests (100% Same Platform, 100% Same Bone Marrow Nich
        quantify how single-cell differentiation state (PC/UPR C2 minus MBC/MZ C1) drives Homing Receptors
        (CXCR4, SDC1, CXCR5, CCR6, CCR7, GPR183, SELL, ITGB7, S1PR1) independent of organ or genotype!
 """
+from pathlib import Path
 import os
 import glob
 import json
@@ -30,7 +31,7 @@ import seaborn as sns
 warnings.filterwarnings("ignore")
 sc.settings.verbosity = 1
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 SC_DIR = os.path.join(PROJ, "data", "raw", "scrna", "GSE235723_scRNA")
 META = os.path.join(PROJ, "data", "metadata")
 RES_SC = os.path.join(PROJ, "results", "wp4_singlecell")

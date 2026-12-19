@@ -13,6 +13,7 @@ Key Analyses:
      -> Empirical benchmark of how much variance pure homing/site differences explain inside a single lymphoma entity!
   5. Leak-Free In-Fold Homing Ablation & Residualization + 500x Expression-Matched Permutation Null on Bulk B-cell-expressed gene space.
 """
+from pathlib import Path
 import os
 import json
 import warnings
@@ -33,7 +34,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 META = os.path.join(PROJ, "data", "metadata")
 RES_W2 = os.path.join(PROJ, "results", "wp2_drivers")

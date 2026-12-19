@@ -2,6 +2,7 @@
 WP4 Epigenetic Cell-of-Origin Verification (GSE237299, Blood 2026) &
 Within-MALT Multi-Organ Homing vs Driver Stratification (Zenodo 19388891, n=145).
 """
+from pathlib import Path
 import os
 import json
 import warnings
@@ -16,7 +17,7 @@ import seaborn as sns
 
 warnings.filterwarnings("ignore")
 
-PROJ = r"c:\Users\guoch\OneDrive\01-研究\2026-30 WM vs MZL MYD88"
+PROJ = str(Path(__file__).resolve().parent.parent)
 RAW = os.path.join(PROJ, "data", "raw")
 META = os.path.join(PROJ, "data", "metadata")
 RES_M = os.path.join(PROJ, "results", "wp4_methylation")
